@@ -14,7 +14,7 @@ Built with **React 19**, **Vite**, **TypeScript**, **Tailwind CSS v4**, **Lucide
 - 🛠️ **Skills & Badges**: Categorized competency chips across Programming, Web Dev, Databases, CS Core, Developer Tools, and Currently Learning (no artificial progress percentages).
 - 💼 **Vertical Experience Timeline**: Includes verified virtual internships (**Infosys Springboard 7.0 Batch 1**), open-source contributions (**GSSoC 2026 AI/Agents Track**), and frontend development internships.
 - 🚀 **Featured Case Study & Project Grid**: Dedicated case study card for **ArogyaMitra AI Healthcare Platform** plus filterable project cards with modal details drawers.
-- 🏆 **Achievements & Education**: Non-exaggerated hackathon records (Buildathon Qualifier, National Hackathon) and academic track timeline (B.Tech CSE 8.7 CGPA, Intermediate 93%, SSC 97%).
+- 🏆 **Achievements & Education**: Non-exaggerated hackathon records (Buildathon Qualifier, National Hackathon) and academic track timeline (B.Tech CSE, Intermediate, SSC).
 - 📬 **Interactive Contact & Connect**: Direct email copy, prefilled mailto draft launcher, and quick profile CTAs for GitHub & LinkedIn.
 - 📱 **100% Responsive & Accessible**: Mobile navigation drawer, semantic HTML5 structure, and SEO metadata.
 

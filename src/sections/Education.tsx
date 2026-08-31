@@ -35,9 +35,11 @@ export const Education: React.FC = () => {
                     <Calendar size={14} className="text-blue-400" />
                     {edu.period}
                   </span>
-                  <div className="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-bold font-mono">
-                    {edu.scoreLabel}: {edu.score}
-                  </div>
+                  {edu.scoreLabel && edu.score && (
+                    <div className="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-bold font-mono">
+                      {edu.scoreLabel}: {edu.score}
+                    </div>
+                  )}
                 </div>
 
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-600/20 to-violet-600/20 border border-blue-500/30 flex items-center justify-center text-blue-400 mb-4 group-hover:scale-110 transition-transform">
